@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this preliminary manuscript or its associated repository, please cite it as below."
+title: "Structural Classification of Cross-Block Four-Term Arithmetic Progressions in Multi-Orbit Constructions"
+authors:
+  - family-names: Zhang
+    given-names: Hongzhao
+repository-code: "https://github.com/zhang0004-prog/multi-orbit-4ap-classification"
+type: software
+abstract: "Preliminary, not-peer-reviewed research manuscript on cross-block four-term arithmetic progressions in multi-orbit constructions. This work does not claim to solve Erdős Problem #160."
+keywords:
+  - arithmetic progressions
+  - four-term arithmetic progressions
+  - extremal combinatorics
+  - multi-orbit constructions
+  - Erdős Problem 160
+license: MIT
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: Zhang
+      given-names: Hongzhao
+  title: "Structural Classification of Cross-Block Four-Term Arithmetic Progressions in Multi-Orbit Constructions"
+  year: 2026
+  notes: "Preliminary research manuscript. Not peer reviewed. No DOI assigned."
+  url: "https://github.com/zhang0004-prog/multi-orbit-4ap-classification"
